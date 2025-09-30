@@ -1,0 +1,69 @@
+<?php include 'navbar.php'; ?>
+
+<!-- Header Start -->
+<div class="container-fluid bg-breadcrumb">
+    <div class="container text-center py-5" style="max-width: 900px;">
+        <h4 class="text-white display-4 mb-4 wow fadeInDown" data-wow-delay="0.1s">Videos ASC-1 (Automatic Switcher & Counter)</h4>
+        <ol class="breadcrumb d-flex justify-content-center mb-0 wow fadeInDown" data-wow-delay="0.3s">
+            <li class="breadcrumb-item"><a href="index.php">Home</a></li>
+            <li class="breadcrumb-item"><a href="product-videos.php">Product Videos</a></li>
+            <li class="breadcrumb-item active text-primary">Videos ASC-1</li>
+        </ol>    
+    </div>
+</div>
+<!-- Header End -->
+
+<!-- Videos ASC-1 Content Start -->
+<div class="container-fluid py-5">
+    <div class="container py-5">
+        <div class="row">
+            <div class="col-lg-8 wow fadeInUp" data-wow-delay="0.2s">
+                <h1 class="display-4 mb-4">Videos ASC-1 (Automatic Switcher & Counter)</h1>
+                <p class="mb-4">Detailed video tutorials for the ASC-1 (Automatic Switcher & Counter) covering various aspects of operation and testing procedures.</p>
+                
+                <!-- Video 1 -->
+                <div class="card mb-4">
+                    <div class="card-body">
+                        <h3 class="card-title">1. Complete Description of ASC-1 (Automatic Switcher & Counter)</h3>
+                        <p class="card-text">You can view the above video on YouTube at <a href="https://youtu.be/655clo5LUQk" target="_blank">https://youtu.be/655clo5LUQk</a></p>
+                        <div class="ratio ratio-16x9 mb-3">
+                            <iframe src="https://www.youtube.com/embed/655clo5LUQk" title="Complete Description of ASC-1 (Automatic Switcher & Counter)" allowfullscreen></iframe>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="text-center mt-4">
+                    <a href="https://mediumseagreen-badger-964419.hostingersite.com/product-videos/videos-asc-1/" 
+                       class="btn btn-success btn-lg" target="_blank">
+                        <i class="fas fa-external-link-alt me-2"></i>View Original ASC-1 Videos Page
+                    </a>
+                </div>
+            </div>
+            
+            <div class="col-lg-4 wow fadeInUp" data-wow-delay="0.4s">
+                <div class="bg-light p-4 rounded">
+                    <h4 class="mb-4">ASC-1 Resources</h4>
+                    <ul class="list-unstyled">
+                        <li class="mb-3"><a href="asc-1.php" class="text-decoration-none"><i class="fas fa-microchip me-2"></i> ASC-1 Product Page</a></li>
+                        <li class="mb-3"><a href="burn-in-testing.php" class="text-decoration-none"><i class="fas fa-fire me-2"></i> Burn-In Testing Guide</a></li>
+                        <li class="mb-3"><a href="testing-setup.php" class="text-decoration-none"><i class="fas fa-cogs me-2"></i> Testing Setup Guide</a></li>
+                        <li><a href="test-report.php" class="text-decoration-none"><i class="fas fa-file-alt me-2"></i> Test Reports</a></li>
+                    </ul>
+                </div>
+                
+                <div class="bg-light p-4 rounded mt-4">
+                    <h4 class="mb-4">Related Products</h4>
+                    <ul class="list-unstyled">
+                        <li class="mb-3"><a href="prpt-16.php" class="text-decoration-none"><i class="fas fa-sync-alt me-2"></i> PRPT-16</a></li>
+                        <li class="mb-3"><a href="dtm-1.php" class="text-decoration-none"><i class="fas fa-microchip me-2"></i> DTM-1</a></li>
+                        <li class="mb-3"><a href="thdpm-1.php" class="text-decoration-none"><i class="fas fa-wave-square me-2"></i> THDPM-1</a></li>
+                        <li><a href="dpa-1.php" class="text-decoration-none"><i class="fas fa-bolt me-2"></i> DPA-1</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- Videos ASC-1 Content End -->
+
+<?php include 'footer.php'; ?>
